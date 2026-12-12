@@ -21,7 +21,7 @@ export const Header = () => {
          <div className="actions sm:order-2 lg:order-3 sm:max-lg:ml-auto sm:max-lg:mr-8">
             <IngresarMenu />
          </div>
-         <div className="lg:order-1 w-full sm:w-auto mt-12 sm:mt-0">
+         <div className="lg:order-1 w-full sm:w-auto sm:shrink-0 mt-12 sm:mt-0">
             <Link href="/">
             <Image src="/images/logo-light.svg" alt="Sauken" width={219} height={32} className="w-[800px] sm:w-[219px]" />
             </Link>

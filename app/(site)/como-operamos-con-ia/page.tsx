@@ -116,6 +116,9 @@ const ComoOperamosConIaPage = () => {
                      </div>
                      <p className="mt-8 text-base">El detalle de cómo operamos está en <Link href="/infraestructura#ia" className="underline underline-offset-4">infraestructura gestionada</Link>.</p>
 
+                     <H2 className="mt-16 mb-6">Nuestro laboratorio de IA</H2>
+                     <p className="text-base">Además, probamos cómo la inteligencia artificial puede hacer más simple el trabajo de infraestructura, soporte y administración en un servidor propio, dentro de la red de Sauken. Es un servicio experimental y de uso interno. <Link href="/laboratorio-ia" className="underline underline-offset-4">Conocé Sauken IA · Laboratorio</Link>.</p>
+
                      <H2 className="mt-16 mb-6">Nuestros límites</H2>
                      <p className="text-base">La IA no reemplaza el criterio de las personas. Por eso trabajamos con reglas simples:</p>
                      <ul className="mt-4 space-y-2 text-base list-disc pl-5">

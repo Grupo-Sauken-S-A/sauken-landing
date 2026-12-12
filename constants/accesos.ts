@@ -1,4 +1,5 @@
 import { SOCIAL } from "@/constants/site"
+import { LAB_AVISO_CORTO, LAB_CTA, LAB_NOMBRE, LAB_PATH, LAB_TARJETA, LAB_URL } from "@/constants/laboratorio"
 
 export interface Acceso {
    title: string
@@ -9,6 +10,10 @@ export interface Acceso {
    external?: boolean
    /** Páginas de ingreso con usuario: no deben seguirse ni posicionarse */
    nofollow?: boolean
+   /** Aviso de acceso visible en la tarjeta */
+   note?: string
+   /** Página que explica el servicio: la tarjeta muestra dos enlaces (ingresar y qué es) */
+   info?: { href: string; cta: string }
 }
 
 export interface GrupoAccesos {
@@ -83,6 +88,17 @@ export const ACCESOS: GrupoAccesos[] = [
             badge: "Requiere VPN",
             external: true,
          },
+         {
+            title: LAB_NOMBRE,
+            description: LAB_TARJETA,
+            note: LAB_AVISO_CORTO,
+            href: LAB_URL,
+            cta: LAB_CTA,
+            badge: "Requiere VPN",
+            external: true,
+            nofollow: true,
+            info: { href: LAB_PATH, cta: "Qué es" },
+         },
       ],
    },
    {
@@ -124,4 +140,6 @@ export const INGRESAR_ITEMS: Pick<Acceso, "title" | "href" | "badge" | "external
    { title: "Sauken Mail", href: "https://webmail.sauken.com.ar/", external: true, nofollow: true },
    { title: "Sauken Nube", href: "https://nextcloud.sauken.com.ar/", external: true, nofollow: true },
    { title: "Sauken Acceso", href: "https://guacamole.sauken.com.ar/", badge: "Requiere VPN", external: true, nofollow: true },
+   // Va a la página que lo explica, para que el aviso de VPN se vea antes de entrar
+   { title: LAB_NOMBRE, href: LAB_PATH, badge: "Requiere VPN" },
 ]

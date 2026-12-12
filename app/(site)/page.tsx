@@ -180,6 +180,8 @@ export default async function Home() {
 
           <p>Hoy desarrollamos nuestros productos con inteligencia artificial: S-FiDE, hecho 100% con IA, y Ralvy, con más del 90%. <Link href="/desarrollo-con-ia" className="underline underline-offset-4">Conocé cómo trabajamos</Link>.</p>
 
+          <p>También probamos inteligencia artificial en nuestro propio laboratorio, con modelos que corren en infraestructura de Sauken. <Link href="/laboratorio-ia" className="underline underline-offset-4">Conocé Sauken IA · Laboratorio</Link>.</p>
+
           <p>Desde Córdoba, Argentina, extendemos nuestro alcance hacia la región y el resto del mundo.</p>
         </div>
       </SectionHeading>
