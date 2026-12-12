@@ -36,6 +36,7 @@ const ALCANCES = [
       "Con token o tarjeta criptográfica (PKCS#11), archivo de certificado (PKCS#12) o almacén de certificados de Windows.",
       "Firma visible o invisible en PDF, con posición a elección y revisión previa.",
       "Firmas sucesivas y firma de cierre para bloquear el documento aprobado.",
+      "Por lote: una carpeta completa con la contraseña una sola vez, con revisión previa y resultado por documento.",
     ],
   },
   {
@@ -44,6 +45,7 @@ const ALCANCES = [
       "Firmas de documentos XML y PDF, incluso las hechas con otros programas.",
       "Validación de la estructura de un XML contra su esquema XSD.",
       "Estado de revocación del certificado, con avisos claros para no técnicos.",
+      "Verificación y validación por lote, sobre una carpeta completa.",
     ],
   },
   {
